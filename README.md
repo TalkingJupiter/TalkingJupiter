@@ -53,7 +53,7 @@ I design **research-experiments** at DISCL lab, focusing on:
 ### ⚡ Slimming Models Saving Energy
 
 - Distilled Models:
-  - Llama 3.1 · Qwen 2.5 · Gemma2 · HuggingFace
+  - Llama 3.1 · Qwen 2.5 · Gemma2
 - GPUs:
   - H100 · V100 · A100
 
