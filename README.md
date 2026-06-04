@@ -37,13 +37,15 @@ I design **research-experiments** at DISCL lab, focusing on:
 
 ## 📊 System Activity
 
-<p align="center">
+[![GitHub Streak](https://streak-stats.demolab.com?user=talkingjupiter&theme=blood-dark&hide_border=true)](https://git.io/streak-stats)
+
+<!-- <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=talkingjupiter&theme=tokyonight&hide_border=true&background=0D1117&ring=76B900&fire=76B900&currStreakLabel=76B900&cache_seconds=21600&v=2"
     height="150"
     alt="Batuhan Sencer GitHub streak"
   />
-</p>
+</p> -->
 
 
 ## 🚀 Featured Work
