@@ -7,7 +7,7 @@
 <p align="center">
   <b>Undergradure Research Assitant @ Texas Tech University</br>
   HPC · AI · Management Systems · Energy Efficiency</b><br/>
-  Santa Clara, CA
+  Lubbock, TX
 </p>
 
 <p align="center">
