@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="190" viewBox="0 0 470 190">
+<style>@keyframes p{50%{opacity:.15}}@keyframes sh{from{transform:translateX(-300px)}to{transform:translateX(800px)}}.sh{animation:sh 4s ease-in-out infinite}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="cc"><rect width="470" height="190" rx="12"/></clipPath></defs>
+<g clip-path="url(#cc)">
+<rect width="470" height="190" fill="#0b0f14"/>
+<rect width="4" height="190" fill="#f59e0b"/>
+<circle cx="12" cy="20" r="2" fill="#262e3a"/><circle cx="458" cy="20" r="2" fill="#262e3a"/><circle cx="12" cy="95" r="2" fill="#262e3a"/><circle cx="458" cy="95" r="2" fill="#262e3a"/><circle cx="12" cy="170" r="2" fill="#262e3a"/><circle cx="458" cy="170" r="2" fill="#262e3a"/>
+<text x="24" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6b7280" letter-spacing="2">U04</text>
+<rect x="378" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.37s 0.71s ease-in-out infinite"/><rect x="387" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.98s 0.68s ease-in-out infinite"/><rect x="396" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.13s 0.23s ease-in-out infinite"/><rect x="405" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 0.72s 0.15s ease-in-out infinite"/><rect x="414" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.52s 0.01s ease-in-out infinite"/><rect x="423" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.76s 0.18s ease-in-out infinite"/><rect x="432" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 0.99s 0.15s ease-in-out infinite"/><rect x="441" y="160" width="5" height="5" rx="1" fill="#f59e0b" style="animation:p 1.35s 0.61s ease-in-out infinite"/>
+<text x="24" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#f3f4f6">Liman ⛵</text>
+<text x="24" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#f59e0b">iOS · coming soon</text>
+<text x="24" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9ca3af">A calm, private, on-device app for tracking</text>
+<text x="24" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9ca3af">the things in your life. No ads, ever.</text>
+<rect x="24" y="148" width="54" height="20" rx="10" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="51" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#f59e0b">Swift</text><rect x="84.0" y="148" width="68" height="20" rx="10" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="118" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#f59e0b">SwiftUI</text><rect x="158.4" y="148" width="61" height="20" rx="10" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="189" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#f59e0b">Lottie</text>
+<text x="446" y="28" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#f59e0b" letter-spacing="1.5">SOON</text>
+<rect class="sh" width="160" height="190" fill="url(#g)" transform="skewX(-20)"/>
+</g>
+<rect x=".5" y=".5" width="469" height="189" rx="12" fill="none" stroke="#262e3a"/>
+</svg>
